@@ -19,6 +19,8 @@ GICC_GROUP 注入器是客户端 DLL 替换与代理一体化工具：一键把�
 
 
 FREE SOFTWARE NOT FOR SALE！！！
+
+
 下载地址：https://github.com/HAO12301/genshinimpact_auto-_rsa/
 
 
